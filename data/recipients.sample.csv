@@ -1,0 +1,5 @@
+Name,Email,WhatsApp,Channel,OptIn
+John Fernandes,john.fernandes@example.com,+919876543210,Both,Yes
+Priya Menon,priya.menon@example.com,+919812345678,Email,Yes
+Thomas D'Souza,thomas.dsouza@example.com,+919845123456,WhatsApp,Yes
+Alice Rao,alice.rao@example.com,,Email,No

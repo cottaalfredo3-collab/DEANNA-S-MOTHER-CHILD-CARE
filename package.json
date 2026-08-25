@@ -1,0 +1,18 @@
+{
+  "name": "catindia-distribution-tool",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Distribute each new CatIndia magazine issue to the recipient list by email and WhatsApp.",
+  "type": "commonjs",
+  "main": "src/send.js",
+  "scripts": {
+    "send": "node src/send.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "nodemailer": "^6.9.14",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
