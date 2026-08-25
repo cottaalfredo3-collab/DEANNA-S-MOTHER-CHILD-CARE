@@ -1,0 +1,13 @@
+node_modules/
+.env
+/logs/*.csv
+/wwebjs_auth/
+/wwebjs_cache/
+.DS_Store
+*.log
+
+# Real recipient list contains personal data (names/emails/phone numbers) —
+# never commit it. Only the sample template is tracked.
+/data/recipients.xlsx
+/data/recipients.xlsm
+/data/recipients.csv
