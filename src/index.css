@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-heading: 'EB Garamond', 'Cormorant Garamond', Garamond, Georgia, serif;
+  --font-sans: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --color-navy-50: #eef2f7;
+  --color-navy-100: #d3ddea;
+  --color-navy-200: #a7bbd5;
+  --color-navy-300: #7b99bf;
+  --color-navy-400: #4f77aa;
+  --color-navy-500: #2c5386;
+  --color-navy-600: #24446e;
+  --color-navy-700: #1f3864;
+  --color-navy-800: #182a4b;
+  --color-navy-900: #111d33;
+
+  --color-gold-50: #fbf3e2;
+  --color-gold-100: #f5e2b5;
+  --color-gold-200: #eecd82;
+  --color-gold-300: #e2b657;
+  --color-gold-400: #d0a13a;
+  --color-gold-500: #b8860b;
+  --color-gold-600: #a37509;
+  --color-gold-700: #816008;
+  --color-gold-800: #614807;
+  --color-gold-900: #423105;
+
+  --color-cream: #f5f1e6;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream);
+  color: var(--color-navy-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
